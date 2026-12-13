@@ -19,8 +19,8 @@
 /****************************************
  * Wi-Fi
  ****************************************/
-const char* WIFI_SSID = "Fercio";
-const char* WIFI_PASS = "TW1A2P3D";
+const char* WIFI_SSID = "YOUR_WIFI_SSID";
+const char* WIFI_PASS = "YOUR_WIFI_PASSWORD";
 
 /****************************************
  * MQTT

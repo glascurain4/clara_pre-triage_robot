@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Arduino / PlatformIO
+.pio/
+build/
+
+# Node-RED local data
+.node-red/
+node_modules/

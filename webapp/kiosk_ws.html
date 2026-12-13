@@ -529,7 +529,7 @@
 
 <script>
 /*** CONFIGURABLES (tiempos y mínimos) ***/
-const WS_URL = "ws://10.25.82.235:1880/ws/pretriage";   // <-- AJUSTAR IP, DEBE SER LA MISMA EN KIOSK Y DASHBOARD
+const WS_URL = "ws://NODE_RED_IP:1880/ws/pretriage";   // <-- AJUSTAR IP, DEBE SER LA MISMA EN KIOSK Y DASHBOARD
 const PREP_HR_MS = 5000, CAP_HR_MS = 15000;      // 5 s prep + 15 s captura
 const PREP_T_MS  = 5000, CAP_T_MS  = 15000;
 const PREP_W_MS = 5000, CAP_W_MS = 15000;  // 5 s prep + 15 s captura para peso
@@ -1080,7 +1080,7 @@ function makeShareId(){
 }
 
 // Construye la URL de share.html en la misma carpeta que kiosk.html
-// Ej: http://10.30.99.110:1880/share.html?id=ABC123
+// Ej: http://NODE_RED_IP:1880/share.html?id=ABC123
 function makeShareURL(id){
   const basePath = location.pathname.replace(/[^/]+$/,'');  // carpeta actual
   const base = `${location.protocol}//${location.host}${basePath}`;

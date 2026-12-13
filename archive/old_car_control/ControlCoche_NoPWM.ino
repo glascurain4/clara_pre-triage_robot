@@ -2,8 +2,8 @@
 #include <PubSubClient.h>
 
 // ====== CONFIG WiFi/MQTT ======
-const char* WIFI_SSID = "Fercio";
-const char* WIFI_PASS = "TW1A2P3D";
+const char* WIFI_SSID = "YOUR_WIFI_SSID";
+const char* WIFI_PASS = "YOUR_WIFI_PASSWORD";
 
 const char* MQTT_HOST = "test.mosquitto.org";
 const uint16_t MQTT_PORT = 1883;

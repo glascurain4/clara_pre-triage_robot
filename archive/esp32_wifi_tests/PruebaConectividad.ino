@@ -1,8 +1,8 @@
 #include <WiFi.h>
 #include <esp_wifi.h>
 
-const char* WIFI_SSID = "Fercio";
-const char* WIFI_PASS = "TW1A2P3D";
+const char* WIFI_SSID = "YOUR_WIFI_SSID";
+const char* WIFI_PASS = "YOUR_WIFI_PASSWORD";
 
 const int LED = 2;
 
@@ -51,7 +51,7 @@ void onWiFiEvent(WiFiEvent_t event, WiFiEventInfo_t info) {
 }
 
 bool connectWithBSSIDLock() {
-  Serial.println("\n=== Escaneando SSID 'Fercio' (solo 2.4 GHz) ===");
+  Serial.println("\n=== Escaneando SSID objetivo (solo 2.4 GHz) ===");
   int n = WiFi.scanNetworks(/*async=*/false, /*hidden=*/true);
   if (n <= 0) { Serial.println("No se hallaron redes."); return false; }
 
@@ -75,7 +75,7 @@ bool connectWithBSSIDLock() {
   }
 
   if (best < 0) {
-    Serial.println("SSID 'Fercio' no encontrado en 2.4 GHz.");
+    Serial.println("SSID objetivo no encontrado en 2.4 GHz.");
     return false;
   }
 
